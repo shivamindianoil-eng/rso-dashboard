@@ -1,67 +1,67 @@
 Section,DO,Metric,Value
-Total Open Critical Leads,AJMER DO,Not Acknowledged,3
-Total Open Critical Leads,AJMER DO,Pending at FO,7
-Total Open Critical Leads,AJMER DO,Pending at DRH,1
-Total Open Critical Leads,AJMER DO,Total,11
-Total Open Leads,AJMER DO,Not Acknowledged,14
-Total Open Leads,AJMER DO,Pending at FO,223
-Total Open Leads,AJMER DO,Pending at DRH,34
-Total Open Leads,AJMER DO,Total,271
+Total Open Critical Leads,AJMER DO,Not Acknowledged,1
+Total Open Critical Leads,AJMER DO,Pending at FO,9
+Total Open Critical Leads,AJMER DO,Pending at DRH,2
+Total Open Critical Leads,AJMER DO,Total,12
+Total Open Leads,AJMER DO,Not Acknowledged,20
+Total Open Leads,AJMER DO,Pending at FO,205
+Total Open Leads,AJMER DO,Pending at DRH,19
+Total Open Leads,AJMER DO,Total,244
 Total Open Critical Leads,Jaipur DO,Not Acknowledged,0
-Total Open Critical Leads,Jaipur DO,Pending at FO,2
+Total Open Critical Leads,Jaipur DO,Pending at FO,3
 Total Open Critical Leads,Jaipur DO,Pending at DRH,0
-Total Open Critical Leads,Jaipur DO,Total,2
-Total Open Leads,Jaipur DO,Not Acknowledged,3
-Total Open Leads,Jaipur DO,Pending at FO,197
-Total Open Leads,Jaipur DO,Pending at DRH,12
-Total Open Leads,Jaipur DO,Total,212
-Total Open Critical Leads,Jodhpur DO,Not Acknowledged,0
-Total Open Critical Leads,Jodhpur DO,Pending at FO,11
-Total Open Critical Leads,Jodhpur DO,Pending at DRH,0
-Total Open Critical Leads,Jodhpur DO,Total,11
-Total Open Leads,Jodhpur DO,Not Acknowledged,1
-Total Open Leads,Jodhpur DO,Pending at FO,173
-Total Open Leads,Jodhpur DO,Pending at DRH,0
-Total Open Leads,Jodhpur DO,Total,174
+Total Open Critical Leads,Jaipur DO,Total,3
+Total Open Leads,Jaipur DO,Not Acknowledged,10
+Total Open Leads,Jaipur DO,Pending at FO,187
+Total Open Leads,Jaipur DO,Pending at DRH,0
+Total Open Leads,Jaipur DO,Total,197
+Total Open Critical Leads,Jodhpur DO,Not Acknowledged,1
+Total Open Critical Leads,Jodhpur DO,Pending at FO,12
+Total Open Critical Leads,Jodhpur DO,Pending at DRH,2
+Total Open Critical Leads,Jodhpur DO,Total,15
+Total Open Leads,Jodhpur DO,Not Acknowledged,24
+Total Open Leads,Jodhpur DO,Pending at FO,106
+Total Open Leads,Jodhpur DO,Pending at DRH,40
+Total Open Leads,Jodhpur DO,Total,170
 Total Open Critical Leads,Udaipur DO,Not Acknowledged,0
-Total Open Critical Leads,Udaipur DO,Pending at FO,3
-Total Open Critical Leads,Udaipur DO,Pending at DRH,0
-Total Open Critical Leads,Udaipur DO,Total,3
-Total Open Leads,Udaipur DO,Not Acknowledged,13
-Total Open Leads,Udaipur DO,Pending at FO,168
-Total Open Leads,Udaipur DO,Pending at DRH,18
-Total Open Leads,Udaipur DO,Total,199
-Total Open Critical Leads,RSO,Not Acknowledged,3
-Total Open Critical Leads,RSO,Pending at FO,23
-Total Open Critical Leads,RSO,Pending at DRH,1
-Total Open Critical Leads,RSO,Total,27
-Total Open Leads,RSO,Not Acknowledged,31
-Total Open Leads,RSO,Pending at FO,761
-Total Open Leads,RSO,Pending at DRH,64
-Total Open Leads,RSO,Total,856
+Total Open Critical Leads,Udaipur DO,Pending at FO,0
+Total Open Critical Leads,Udaipur DO,Pending at DRH,1
+Total Open Critical Leads,Udaipur DO,Total,1
+Total Open Leads,Udaipur DO,Not Acknowledged,49
+Total Open Leads,Udaipur DO,Pending at FO,165
+Total Open Leads,Udaipur DO,Pending at DRH,10
+Total Open Leads,Udaipur DO,Total,224
+Total Open Critical Leads,RSO,Not Acknowledged,2
+Total Open Critical Leads,RSO,Pending at FO,24
+Total Open Critical Leads,RSO,Pending at DRH,5
+Total Open Critical Leads,RSO,Total,31
+Total Open Leads,RSO,Not Acknowledged,103
+Total Open Leads,RSO,Pending at FO,663
+Total Open Leads,RSO,Pending at DRH,69
+Total Open Leads,RSO,Total,835
 Ageing Analysis — Critical Leads,AJMER DO,0-3 Days,0
-Ageing Analysis — Critical Leads,AJMER DO,3-10 Days,3
-Ageing Analysis — Critical Leads,AJMER DO,10-30 Days,0
-Ageing Analysis — Critical Leads,AJMER DO,More than 30 Days,8
-Ageing Analysis — Critical Leads,AJMER DO,Total,11
+Ageing Analysis — Critical Leads,AJMER DO,3-10 Days,1
+Ageing Analysis — Critical Leads,AJMER DO,10-30 Days,2
+Ageing Analysis — Critical Leads,AJMER DO,More than 30 Days,9
+Ageing Analysis — Critical Leads,AJMER DO,Total,12
 Ageing Analysis — Critical Leads,Jaipur DO,0-3 Days,0
-Ageing Analysis — Critical Leads,Jaipur DO,3-10 Days,1
+Ageing Analysis — Critical Leads,Jaipur DO,3-10 Days,2
 Ageing Analysis — Critical Leads,Jaipur DO,10-30 Days,1
 Ageing Analysis — Critical Leads,Jaipur DO,More than 30 Days,0
-Ageing Analysis — Critical Leads,Jaipur DO,Total,2
-Ageing Analysis — Critical Leads,Jodhpur DO,0-3 Days,0
-Ageing Analysis — Critical Leads,Jodhpur DO,3-10 Days,2
-Ageing Analysis — Critical Leads,Jodhpur DO,10-30 Days,5
-Ageing Analysis — Critical Leads,Jodhpur DO,More than 30 Days,4
-Ageing Analysis — Critical Leads,Jodhpur DO,Total,11
+Ageing Analysis — Critical Leads,Jaipur DO,Total,3
+Ageing Analysis — Critical Leads,Jodhpur DO,0-3 Days,1
+Ageing Analysis — Critical Leads,Jodhpur DO,3-10 Days,4
+Ageing Analysis — Critical Leads,Jodhpur DO,10-30 Days,3
+Ageing Analysis — Critical Leads,Jodhpur DO,More than 30 Days,7
+Ageing Analysis — Critical Leads,Jodhpur DO,Total,15
 Ageing Analysis — Critical Leads,Udaipur DO,0-3 Days,0
-Ageing Analysis — Critical Leads,Udaipur DO,3-10 Days,1
-Ageing Analysis — Critical Leads,Udaipur DO,10-30 Days,1
+Ageing Analysis — Critical Leads,Udaipur DO,3-10 Days,0
+Ageing Analysis — Critical Leads,Udaipur DO,10-30 Days,0
 Ageing Analysis — Critical Leads,Udaipur DO,More than 30 Days,1
-Ageing Analysis — Critical Leads,Udaipur DO,Total,3
-Ageing Analysis — Critical Leads,RSO,0-3 Days,0
+Ageing Analysis — Critical Leads,Udaipur DO,Total,1
+Ageing Analysis — Critical Leads,RSO,0-3 Days,1
 Ageing Analysis — Critical Leads,RSO,3-10 Days,7
-Ageing Analysis — Critical Leads,RSO,10-30 Days,7
-Ageing Analysis — Critical Leads,RSO,More than 30 Days,13
-Ageing Analysis — Critical Leads,RSO,Total,27
-META,,AsOfDate,03-Nov-2026
+Ageing Analysis — Critical Leads,RSO,10-30 Days,6
+Ageing Analysis — Critical Leads,RSO,More than 30 Days,17
+Ageing Analysis — Critical Leads,RSO,Total,31
+META,,AsOfDate,03-Dec-2026

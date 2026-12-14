@@ -21,8 +21,8 @@ Phase Network,Jodhpur,Phase VIII,151
 Phase Network,Jodhpur,Phase IX Orpak,12
 Phase Network,Jodhpur,Phase IX BCT,8
 Phase Network,Jodhpur,Phase X ATOS,16
-Phase Network,Jodhpur,Phase X PINELABS,36
-Phase Network,Jodhpur,Total,731
+Phase Network,Jodhpur,Phase X PINELABS,37
+Phase Network,Jodhpur,Total,732
 Phase Network,Udaipur,Phase VI,164
 Phase Network,Udaipur,Phase VII,309
 Phase Network,Udaipur,Phase VIII,149
@@ -37,8 +37,8 @@ Phase Network,RSO,Phase VIII,581
 Phase Network,RSO,Phase IX Orpak,47
 Phase Network,RSO,Phase IX BCT,32
 Phase Network,RSO,Phase X ATOS,76
-Phase Network,RSO,Phase X PINELABS,116
-Phase Network,RSO,Total,2889
+Phase Network,RSO,Phase X PINELABS,118
+Phase Network,RSO,Total,2891
 Phase IX — Orpak,Ajmer,PO Number,12
 Phase IX — Orpak,Ajmer,Removed By IOCL,0
 Phase IX — Orpak,Ajmer,Site Readiness Received,12
@@ -163,7 +163,7 @@ Phase X — PINELABS,Jodhpur,PO Received,37
 Phase X — PINELABS,Jodhpur,Site Readiness Received,37
 Phase X — PINELABS,Jodhpur,Site Survey Done,37
 Phase X — PINELABS,Jodhpur,Material Dispatched,37
-Phase X — PINELABS,Jodhpur,Power ON,36
+Phase X — PINELABS,Jodhpur,Power ON,37
 Phase X — PINELABS,Udaipur,PO Received,17
 Phase X — PINELABS,Udaipur,Site Readiness Received,17
 Phase X — PINELABS,Udaipur,Site Survey Done,17
@@ -173,70 +173,70 @@ Phase X — PINELABS,RSO,PO Received,118
 Phase X — PINELABS,RSO,Site Readiness Received,118
 Phase X — PINELABS,RSO,Site Survey Done,118
 Phase X — PINELABS,RSO,Material Dispatched,118
-Phase X — PINELABS,RSO,Power ON,116
-RA MOU Status,Ajmer,Automated ROs,606
-RA MOU Status,Ajmer,Communicating Count,596
-RA MOU Status,Ajmer,Communicating Pct,98
-RA MOU Status,Ajmer,NonCommunicating Count,10
-RA MOU Status,Ajmer,NonCommunicating Pct,2
-RA MOU Status,Ajmer,AllDUAllTank Count,583
-RA MOU Status,Ajmer,AllDUAllTank Pct,96
-RA MOU Status,Ajmer,AllDUPartialTank Count,1
+Phase X — PINELABS,RSO,Power ON,118
+RA MOU Status,Ajmer,Automated ROs,608
+RA MOU Status,Ajmer,Communicating Count,603
+RA MOU Status,Ajmer,Communicating Pct,99
+RA MOU Status,Ajmer,NonCommunicating Count,5
+RA MOU Status,Ajmer,NonCommunicating Pct,1
+RA MOU Status,Ajmer,AllDUAllTank Count,592
+RA MOU Status,Ajmer,AllDUAllTank Pct,97
+RA MOU Status,Ajmer,AllDUPartialTank Count,2
 RA MOU Status,Ajmer,AllDUPartialTank Pct,0
-RA MOU Status,Ajmer,PartialDUAllTank Count,12
-RA MOU Status,Ajmer,PartialDUAllTank Pct,2
-RA MOU Status,Ajmer,PartialDUPartialTank Count,0
+RA MOU Status,Ajmer,PartialDUAllTank Count,6
+RA MOU Status,Ajmer,PartialDUAllTank Pct,1
+RA MOU Status,Ajmer,PartialDUPartialTank Count,3
 RA MOU Status,Ajmer,PartialDUPartialTank Pct,0
-RA MOU Status,Jaipur,Automated ROs,725
-RA MOU Status,Jaipur,Communicating Count,712
+RA MOU Status,Jaipur,Automated ROs,720
+RA MOU Status,Jaipur,Communicating Count,708
 RA MOU Status,Jaipur,Communicating Pct,98
-RA MOU Status,Jaipur,NonCommunicating Count,13
+RA MOU Status,Jaipur,NonCommunicating Count,12
 RA MOU Status,Jaipur,NonCommunicating Pct,2
-RA MOU Status,Jaipur,AllDUAllTank Count,692
-RA MOU Status,Jaipur,AllDUAllTank Pct,95
-RA MOU Status,Jaipur,AllDUPartialTank Count,2
-RA MOU Status,Jaipur,AllDUPartialTank Pct,0
-RA MOU Status,Jaipur,PartialDUAllTank Count,17
-RA MOU Status,Jaipur,PartialDUAllTank Pct,2
-RA MOU Status,Jaipur,PartialDUPartialTank Count,1
+RA MOU Status,Jaipur,AllDUAllTank Count,694
+RA MOU Status,Jaipur,AllDUAllTank Pct,96
+RA MOU Status,Jaipur,AllDUPartialTank Count,4
+RA MOU Status,Jaipur,AllDUPartialTank Pct,1
+RA MOU Status,Jaipur,PartialDUAllTank Count,7
+RA MOU Status,Jaipur,PartialDUAllTank Pct,1
+RA MOU Status,Jaipur,PartialDUPartialTank Count,3
 RA MOU Status,Jaipur,PartialDUPartialTank Pct,0
-RA MOU Status,Jodhpur,Automated ROs,650
-RA MOU Status,Jodhpur,Communicating Count,637
+RA MOU Status,Jodhpur,Automated ROs,655
+RA MOU Status,Jodhpur,Communicating Count,643
 RA MOU Status,Jodhpur,Communicating Pct,98
-RA MOU Status,Jodhpur,NonCommunicating Count,13
+RA MOU Status,Jodhpur,NonCommunicating Count,12
 RA MOU Status,Jodhpur,NonCommunicating Pct,2
-RA MOU Status,Jodhpur,AllDUAllTank Count,618
+RA MOU Status,Jodhpur,AllDUAllTank Count,621
 RA MOU Status,Jodhpur,AllDUAllTank Pct,95
-RA MOU Status,Jodhpur,AllDUPartialTank Count,5
+RA MOU Status,Jodhpur,AllDUPartialTank Count,7
 RA MOU Status,Jodhpur,AllDUPartialTank Pct,1
 RA MOU Status,Jodhpur,PartialDUAllTank Count,13
 RA MOU Status,Jodhpur,PartialDUAllTank Pct,2
-RA MOU Status,Jodhpur,PartialDUPartialTank Count,1
+RA MOU Status,Jodhpur,PartialDUPartialTank Count,2
 RA MOU Status,Jodhpur,PartialDUPartialTank Pct,0
-RA MOU Status,Udaipur,Automated ROs,563
-RA MOU Status,Udaipur,Communicating Count,546
-RA MOU Status,Udaipur,Communicating Pct,97
-RA MOU Status,Udaipur,NonCommunicating Count,17
-RA MOU Status,Udaipur,NonCommunicating Pct,3
-RA MOU Status,Udaipur,AllDUAllTank Count,530
-RA MOU Status,Udaipur,AllDUAllTank Pct,94
-RA MOU Status,Udaipur,AllDUPartialTank Count,5
+RA MOU Status,Udaipur,Automated ROs,575
+RA MOU Status,Udaipur,Communicating Count,568
+RA MOU Status,Udaipur,Communicating Pct,99
+RA MOU Status,Udaipur,NonCommunicating Count,7
+RA MOU Status,Udaipur,NonCommunicating Pct,1
+RA MOU Status,Udaipur,AllDUAllTank Count,555
+RA MOU Status,Udaipur,AllDUAllTank Pct,97
+RA MOU Status,Udaipur,AllDUPartialTank Count,3
 RA MOU Status,Udaipur,AllDUPartialTank Pct,1
-RA MOU Status,Udaipur,PartialDUAllTank Count,8
+RA MOU Status,Udaipur,PartialDUAllTank Count,5
 RA MOU Status,Udaipur,PartialDUAllTank Pct,1
-RA MOU Status,Udaipur,PartialDUPartialTank Count,3
+RA MOU Status,Udaipur,PartialDUPartialTank Count,5
 RA MOU Status,Udaipur,PartialDUPartialTank Pct,1
-RA MOU Status,RSO,Automated ROs,2544
-RA MOU Status,RSO,Communicating Count,2491
-RA MOU Status,RSO,Communicating Pct,98
-RA MOU Status,RSO,NonCommunicating Count,53
-RA MOU Status,RSO,NonCommunicating Pct,2
-RA MOU Status,RSO,AllDUAllTank Count,2423
-RA MOU Status,RSO,AllDUAllTank Pct,95
-RA MOU Status,RSO,AllDUPartialTank Count,13
+RA MOU Status,RSO,Automated ROs,2558
+RA MOU Status,RSO,Communicating Count,2522
+RA MOU Status,RSO,Communicating Pct,99
+RA MOU Status,RSO,NonCommunicating Count,36
+RA MOU Status,RSO,NonCommunicating Pct,1
+RA MOU Status,RSO,AllDUAllTank Count,2462
+RA MOU Status,RSO,AllDUAllTank Pct,96
+RA MOU Status,RSO,AllDUPartialTank Count,16
 RA MOU Status,RSO,AllDUPartialTank Pct,1
-RA MOU Status,RSO,PartialDUAllTank Count,50
-RA MOU Status,RSO,PartialDUAllTank Pct,2
-RA MOU Status,RSO,PartialDUPartialTank Count,5
-RA MOU Status,RSO,PartialDUPartialTank Pct,0
-META,,AsOfDate,01-Nov-2026
+RA MOU Status,RSO,PartialDUAllTank Count,31
+RA MOU Status,RSO,PartialDUAllTank Pct,1
+RA MOU Status,RSO,PartialDUPartialTank Count,13
+RA MOU Status,RSO,PartialDUPartialTank Pct,1
+META,,AsOfDate,01-Dec-2026
