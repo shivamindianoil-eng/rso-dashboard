@@ -322,7 +322,7 @@ function renderFocusList(){
 }
 
 function renderRanking(){
-  document.getElementById('rsoRankBig').textContent = ranking.rsoRank!==null ? `${ranking.rsoRank} of ${ranking.totalStates!==null?ranking.totalStates:'—'}` : '—';
+  document.getElementById('rsoRankBig').textContent = ranking.rsoRank!==null ? (ranking.totalStates!==null ? `${ranking.rsoRank} of ${ranking.totalStates}` : `${ranking.rsoRank}`) : '—';
   const states = (ranking.top3||'').split(',').map(s=>s.trim()).filter(Boolean);
   document.getElementById('top3List').innerHTML = states.map((s,i)=>
     `<span style="display:inline-flex; align-items:center; gap:6px; font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:14px; padding:8px 16px; border-radius:20px; background:var(--excellent); color:#fff;">#${i+1} ${s}</span>`
