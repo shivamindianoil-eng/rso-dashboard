@@ -696,31 +696,34 @@ NIL Selling ROs — Resolution Status,,RSO,Termination,21
 NIL Selling ROs — Resolution Status,,RSO,Grand Total,57
 Oil Co Market Share,,IOC,RO Count,2945
 Oil Co Market Share,,IOC,Physical Participation,39.0
-Oil Co Market Share,,IOC,MKT Share HSD(R),40.1
-Oil Co Market Share,,IOC,MKT Share Total,39.4
-Oil Co Market Share,,IOC,NW Effec,101.1
+Oil Co Market Share,,IOC,MKT Share MS(R),37.4
+Oil Co Market Share,,IOC,MKT Share HSD(R),39.7
+Oil Co Market Share,,IOC,MKT Share Total,39.1
+Oil Co Market Share,,IOC,NW Effec,100.2
 Oil Co Market Share,,IOC,MS Sales TKL,829
 Oil Co Market Share,,IOC,MS PPT,35
 Oil Co Market Share,,IOC,HSD Sales TKL,1967
-Oil Co Market Share,,IOC,HSD PPT,83
+Oil Co Market Share,,IOC,HSD PPT,84
 Oil Co Market Share,,IOC,MS+HSD Sales TKL,2796
 Oil Co Market Share,,IOC,MS+HSD PPT,119
 Oil Co Market Share,,BPC,RO Count,1571
 Oil Co Market Share,,BPC,Physical Participation,20.8
-Oil Co Market Share,,BPC,MKT Share HSD(R),24.1
-Oil Co Market Share,,BPC,MKT Share Total,24.7
-Oil Co Market Share,,BPC,NW Effec,118.6
+Oil Co Market Share,,BPC,MKT Share MS(R),25.8
+Oil Co Market Share,,BPC,MKT Share HSD(R),23.9
+Oil Co Market Share,,BPC,MKT Share Total,24.5
+Oil Co Market Share,,BPC,NW Effec,117.6
 Oil Co Market Share,,BPC,MS Sales TKL,572
 Oil Co Market Share,,BPC,MS PPT,46
 Oil Co Market Share,,BPC,HSD Sales TKL,1185
 Oil Co Market Share,,BPC,HSD PPT,94
-Oil Co Market Share,,BPC,MS+HSD Sales TKL,1757
+Oil Co Market Share,,BPC,MS+HSD Sales TKL,1758
 Oil Co Market Share,,BPC,MS+HSD PPT,140
 Oil Co Market Share,,HPC,RO Count,1933
 Oil Co Market Share,,HPC,Physical Participation,25.6
-Oil Co Market Share,,HPC,MKT Share HSD(R),28.2
-Oil Co Market Share,,HPC,MKT Share Total,28.1
-Oil Co Market Share,,HPC,NW Effec,109.8
+Oil Co Market Share,,HPC,MKT Share MS(R),27.5
+Oil Co Market Share,,HPC,MKT Share HSD(R),28.0
+Oil Co Market Share,,HPC,MKT Share Total,27.8
+Oil Co Market Share,,HPC,NW Effec,108.8
 Oil Co Market Share,,HPC,MS Sales TKL,610
 Oil Co Market Share,,HPC,MS PPT,39
 Oil Co Market Share,,HPC,HSD Sales TKL,1385
@@ -729,13 +732,62 @@ Oil Co Market Share,,HPC,MS+HSD Sales TKL,1995
 Oil Co Market Share,,HPC,MS+HSD PPT,129
 Oil Co Market Share,,PSU Total,RO Count,6449
 Oil Co Market Share,,PSU Total,Physical Participation,85.4
-Oil Co Market Share,,PSU Total,MKT Share HSD(R),92.4
-Oil Co Market Share,,PSU Total,MKT Share Total,92.2
-Oil Co Market Share,,PSU Total,NW Effec,108.0
+Oil Co Market Share,,PSU Total,MKT Share MS(R),90.7
+Oil Co Market Share,,PSU Total,MKT Share HSD(R),91.6
+Oil Co Market Share,,PSU Total,MKT Share Total,91.4
+Oil Co Market Share,,PSU Total,NW Effec,107.0
 Oil Co Market Share,,PSU Total,MS Sales TKL,2011
 Oil Co Market Share,,PSU Total,MS PPT,39
-Oil Co Market Share,,PSU Total,HSD Sales TKL,4537
+Oil Co Market Share,,PSU Total,HSD Sales TKL,4538
 Oil Co Market Share,,PSU Total,HSD PPT,88
 Oil Co Market Share,,PSU Total,MS+HSD Sales TKL,6549
 Oil Co Market Share,,PSU Total,MS+HSD PPT,127
+Oil Co Market Share,,RIL,RO Count,139
+Oil Co Market Share,,RIL,Physical Participation,1.8
+Oil Co Market Share,,RIL,MKT Share MS(R),2.5
+Oil Co Market Share,,RIL,MKT Share HSD(R),2.4
+Oil Co Market Share,,RIL,MKT Share Total,2.4
+Oil Co Market Share,,RIL,NW Effec,132.1
+Oil Co Market Share,,RIL,MS Sales TKL,55
+Oil Co Market Share,,RIL,MS PPT,50
+Oil Co Market Share,,RIL,HSD Sales TKL,119
+Oil Co Market Share,,RIL,HSD PPT,107
+Oil Co Market Share,,RIL,MS+HSD Sales TKL,174
+Oil Co Market Share,,RIL,MS+HSD PPT,157
+Oil Co Market Share,,NEL,RO Count,967
+Oil Co Market Share,,NEL,Physical Participation,12.8
+Oil Co Market Share,,NEL,MKT Share MS(R),6.8
+Oil Co Market Share,,NEL,MKT Share HSD(R),6.0
+Oil Co Market Share,,NEL,MKT Share Total,6.2
+Oil Co Market Share,,NEL,NW Effec,48.4
+Oil Co Market Share,,NEL,MS Sales TKL,152
+Oil Co Market Share,,NEL,MS PPT,20
+Oil Co Market Share,,NEL,HSD Sales TKL,295
+Oil Co Market Share,,NEL,HSD PPT,38
+Oil Co Market Share,,NEL,MS+HSD Sales TKL,447
+Oil Co Market Share,,NEL,MS+HSD PPT,58
+Oil Co Market Share,,PVT Total,RO Count,1106
+Oil Co Market Share,,PVT Total,Physical Participation,14.6
+Oil Co Market Share,,PVT Total,MKT Share MS(R),9.3
+Oil Co Market Share,,PVT Total,MKT Share HSD(R),8.4
+Oil Co Market Share,,PVT Total,MKT Share Total,8.6
+Oil Co Market Share,,PVT Total,NW Effec,59.0
+Oil Co Market Share,,PVT Total,MS Sales TKL,207
+Oil Co Market Share,,PVT Total,MS PPT,23
+Oil Co Market Share,,PVT Total,HSD Sales TKL,414
+Oil Co Market Share,,PVT Total,HSD PPT,47
+Oil Co Market Share,,PVT Total,MS+HSD Sales TKL,621
+Oil Co Market Share,,PVT Total,MS+HSD PPT,70
+Oil Co Market Share,,Industry Total,RO Count,7555
+Oil Co Market Share,,Industry Total,Physical Participation,100.0
+Oil Co Market Share,,Industry Total,MKT Share MS(R),100
+Oil Co Market Share,,Industry Total,MKT Share HSD(R),100
+Oil Co Market Share,,Industry Total,MKT Share Total,100
+Oil Co Market Share,,Industry Total,NW Effec,100.0
+Oil Co Market Share,,Industry Total,MS Sales TKL,2218
+Oil Co Market Share,,Industry Total,MS PPT,37
+Oil Co Market Share,,Industry Total,HSD Sales TKL,4952
+Oil Co Market Share,,Industry Total,HSD PPT,82
+Oil Co Market Share,,Industry Total,MS+HSD Sales TKL,7170
+Oil Co Market Share,,Industry Total,MS+HSD PPT,119
 META,,,OilCoAsOfDate,01-Dec-2026
